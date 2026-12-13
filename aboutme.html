@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | My Personal Website</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body { 
+            background-color: #f8f9fa; 
+            color: #333; 
+            line-height: 1.6; 
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        nav { background-color: #2b2d31; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .logo { color: #fff; font-size: 1.5rem; font-weight: bold; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: #d1d5db; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: #c56a31; }
+
+        .container { 
+            max-width: 1100px; 
+            margin: 50px auto; 
+            padding: 0 20px; 
+            flex: 1; 
+            width: 100%;
+        }
+        
+        .about-wrapper { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        
+        .profile-image { flex: 1 1 300px; text-align: center; }
+        .profile-image img { 
+            width: 100%; 
+            max-width: 350px; 
+            aspect-ratio: 4 / 5; 
+            object-fit: cover;   
+            border-radius: 15px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+            border: 5px solid #f8f9fa; 
+        }
+        
+        .about-text { flex: 1 1 500px; }
+        .about-text h1 { font-size: 2.5rem; color: #2b2d31; margin-bottom: 20px; }
+        .about-text p { margin-bottom: 15px; color: #4b5563; font-size: 1.1rem; }
+        
+        /* Copper Highlight */
+        .highlight { background-color: #fdf3ec; padding: 2px 5px; border-radius: 3px; font-weight: bold; color: #c56a31; }
+
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background-color: #2b2d31; 
+            color: #9ca3af; 
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="aboutme.html" class="active">About Me</a>
+            <a href="education.html">Education</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="about-wrapper">
+            <div class="profile-image">
+                <img src="image/me4.jpg" alt="Profile Picture">
+            </div>
+
+            <div class="about-text">
+                <h1>Hello, I'm Attif.</h1>
+                <p>I am a creative student currently studying <span class="highlight">Web Design & Development</span>. I love turning complex problems into simple, beautiful, and intuitive designs.</p>
+                <p>When I'm not coding, you can find me listening to music. I am a big fan of bands like Oasis and Radiohead.</p>
+                <br>
+                <p><b>Let's build something great together.</b></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 My Personal Website.</p>
+    </footer>
+
+</body>
+</html>

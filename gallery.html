@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | My Personal Website</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body { 
+            background-color: #ffffff; 
+            color: #333333; 
+            line-height: 1.6; 
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; 
+        }
+        
+        nav { background-color: #2b2d31; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .logo { color: #fff; font-size: 1.5rem; font-weight: bold; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: #d1d5db; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: #c56a31; }
+
+        .container { 
+            max-width: 1000px; 
+            margin: 50px auto; 
+            padding: 0 20px; 
+            flex: 1; 
+            width: 100%;
+        }
+        
+        h1 { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: #2b2d31; }
+        
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+            align-items: stretch; 
+        }
+        
+        /* Charcoal & Copper tinted Card Styling */
+        .media-card { 
+            background-color: #f3f4f6; 
+            border-radius: 12px; 
+            text-align: center; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+            border: 1px solid #e5e7eb; 
+            transition: transform 0.3s, box-shadow 0.3s; 
+            overflow: hidden; 
+            display: flex;
+            flex-direction: column;
+        }
+        .media-card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 8px 25px rgba(197, 106, 49, 0.2); 
+        }
+        
+        .media-card h3 { 
+            color: #2b2d31; 
+            font-size: 1.2rem;
+            height: 70px; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            flex-shrink: 0;
+        }
+        
+        .media-wrapper { 
+            width: 100%; 
+            position: relative;
+            height: 220px; 
+            background-color: #d1d5db; 
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end; 
+        }
+
+        video, .gallery-img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            display: block;
+            border: none;
+        }
+
+        /* AUDIO PLAYER OVERLAY */
+        .audio-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(243, 244, 246, 0.95); 
+            padding: 8px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-top: 1px solid #e5e7eb;
+        }
+        
+        audio {
+            width: 100%;
+            height: 30px;
+            outline: none;
+        }
+
+        footer { 
+            text-align: center; 
+            padding: 20px; 
+            background-color: #2b2d31; 
+            color: #9ca3af; 
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="aboutme.html">About Me</a>
+            <a href="education.html">Education</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Multimedia Gallery</h1>
+
+        <div class="grid">
+            <div class="media-card">
+                <h3>My Favorite Video</h3>
+                <div class="media-wrapper">
+                    <video controls>
+                        <source src="video/Harley_Video.mp4" type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+                </div>
+            </div>
+
+            <div class="media-card">
+                <h3>My Favorite Band</h3>
+                <div class="media-wrapper">
+                    <img src="image/panasea.jpg" alt="My Favorite Band" class="gallery-img">
+                    <div class="audio-container">
+                        <audio controls>
+                            <source src="audio/panasea.mp3" type="audio/mp3">
+                            Your browser does not support audio.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+
+            <div class="media-card">
+                <h3>My Favorite Picture</h3>
+                <div class="media-wrapper">
+                    <img src="image/fav1.jpg" alt="My Favorite Picture" class="gallery-img">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 My Personal Website.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+body
+{
+	background: grey;
+}
+
+h1 
+{
+	color: yellowgreen;
+	background-color: greenyellow;
+	text-align: center;
+}
+
+h3 
+{
+	color: purple;
+	background-color: blueviolet;
+	text-align: center;
+}
+
+h4 
+{
+	color: pink;
+	background-color: whitesmoke;
+	text-align: right;
+}
+
+p 
+{
+	text-align: center;
+	font-family: sans-serif;
+}
+
+table,tr,td,th 
+{
+	border: 3px solid darkred;
+	border-collapse: collapse;
+	text-align: center;
+}
+th 
+{
+	background-color: coral;
+	color: greenyellow;
+}
+tr:hover 
+{
+	background-color: green;
+}

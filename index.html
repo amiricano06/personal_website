@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My Personal Website</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        
+        /* Navigation */
+        nav { background-color: #2b2d31; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .logo { color: #fff; font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: #d1d5db; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: #c56a31; }
+
+        /* HERO SECTION */
+        .hero { 
+            position: relative;
+            height: 85vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            padding: 0 20px; 
+            overflow: hidden; 
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: url('image/me5.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(8px) brightness(0.4); 
+            transform: scale(1.1);
+            z-index: -1;
+        }
+
+        .hero h1 { 
+            font-size: 3.5rem; 
+            margin-bottom: 20px; 
+            color: white; 
+            animation: fadeIn 1s ease-in; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        .hero p { 
+            font-size: 1.2rem; 
+            max-width: 600px; 
+            margin-bottom: 30px; 
+            color: #e2e8f0; 
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+        }
+        .btn { 
+            padding: 12px 30px; 
+            background-color: #c56a31; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            font-weight: bold; 
+            transition: background 0.3s, transform 0.3s; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+        }
+        .btn:hover { 
+            background-color: #a65724; 
+            transform: translateY(-2px);
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        footer { text-align: center; padding: 20px; background-color: #2b2d31; color: #9ca3af; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="aboutme.html">About Me</a>
+            <a href="education.html">Education</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>   
+    </nav>
+
+    <header class="hero">
+        <h1>Welcome to My Space</h1>
+        <p>I am a web design student passionate about creating clean, user-friendly digital experiences. Explore my journey below.</p>
+        <a href="aboutme.html" class="btn">Learn More About Me</a>
+    </header>
+
+    <footer>
+        <p>&copy; 2024 My Personal Website.</p>
+    </footer>
+
+</body>
+</html>

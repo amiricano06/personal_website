@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | My Personal Website</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f8f9fa; color: #333; line-height: 1.6; }
+        
+        nav { background-color: #2b2d31; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .logo { color: #fff; font-size: 1.5rem; font-weight: bold; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: #d1d5db; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: #c56a31; }
+
+        .container { max-width: 900px; margin: 50px auto; padding: 0 20px; }
+        h1 { text-align: center; color: #2b2d31; margin-bottom: 40px; font-size: 2.5rem; }
+        
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 30px; }
+        .card h3 { color: #2b2d31; margin-bottom: 15px; border-bottom: 2px solid #c56a31; display: inline-block; padding-bottom: 5px; }
+        
+        ul { list-style-type: none; padding-left: 0; }
+        ul li { padding: 10px 0; border-bottom: none; }
+        
+        ol { margin-left: 20px; padding: 10px 0; list-style-type: decimal; }
+        ol li { padding: 5px 0; color: #4b5563; }
+
+        /* Professional Table */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; border-radius: 8px; overflow: hidden; box-shadow: 0 0 10px rgba(0,0,0,0.05); }
+        th { background-color: #2b2d31; color: white; padding: 15px; text-align: left; }
+        td { padding: 15px; background-color: white; border-bottom: 1px solid #eee; }
+        tr:hover td { background-color: #fdf3ec; } /* Soft copper hover */
+
+        footer { text-align: center; padding: 20px; background-color: #2b2d31; color: #9ca3af; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="aboutme.html">About Me</a>
+            <a href="education.html" class="active">Education</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>My Education</h1>
+
+        <div class="card">
+            <h3>Subjects This Semester</h3>
+            <ul>
+                <li>IMD 318 - Web Design & Development</li>
+                <li>IMD 317 - Outreach Program</li>
+                <li>IMD 313 - Archives</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Academic Timeline</h3>
+            <ol type="A">
+                <li>Primary School - SK Seri Kota</li>
+                <li>Secondary School - SMK Kota</li>
+                <li>University - UiTM Machang, Malaysia</li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h3>Class Schedule</h3>
+            <table>
+                <tr>
+                    <th>No.</th>
+                    <th>Subject Class</th>
+                    <th>Room</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>IMD 318</td>
+                    <td>D407</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>IMD 317</td>
+                    <td>D107</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 My Personal Website.</p>
+    </footer>
+
+</body>
+</html>
